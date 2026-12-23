@@ -28,7 +28,7 @@
     "babel-preset-react": "^6.24.1",
     "codemirror": "^5.23.0",
     "combokeys": "^3.0.0",
-    "css-loader": "^0.28.9",
+    "css-loader": "^7.1.5",
     "del": "^3.0.0",
     "electron": "1.6.15",
     "electron-rebuild": "^1.7.3",
@@ -57,7 +57,7 @@
     "vue": "^2.5.13",
     "vue-codemirror": "^4.0.3",
     "vue-color": "^2.4.4",
-    "vue-loader": "^13.7.0",
+    "vue-loader": "^17.4.2",
     "vue-material-design-icons": "^1.0.0",
     "vue-template-compiler": "^2.5.13",
     "webpack": "^3.10.0"
